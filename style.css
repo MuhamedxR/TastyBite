@@ -1,0 +1,509 @@
+@font-face{
+    font-family: 'hero';
+    src: url('font/Montserrat-BlackItalic.ttf') format('truetype');
+}
+@font-face{
+    font-family: 'mon';
+    src: url('font/Montserrat-Medium.ttf') format('truetype');
+}
+@font-face{
+    font-family: 'mon2';
+    src: url('font/Montserrat-Bold.ttf') format('truetype');
+}
+@font-face{
+    font-family: 'mon3';
+    src: url('font/Montserrat-SemiBold.ttf') format('truetype');
+}
+@font-face{
+    font-family: 'mon4';
+    src: url('font/Montserrat-ExtraBold.ttf') format('truetype');
+}
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: #fff7ed;
+}
+header, main{
+    width: 90%;
+    margin: auto;
+}
+
+/*
+===============
+|header Begain|
+===============
+*/
+header{
+    height: 100vh;
+}
+header > nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+header > nav > a {
+    text-decoration: none;
+    font-size: 38px;
+    font-family: hero;
+    color: #111827;
+}
+header > nav > a > span{
+    font-size: 38px;
+    font-family: hero;
+    color: #f97316;
+}
+header > nav > section{
+    display: flex;
+    gap: 30px;
+}
+header > nav > section > a{
+    position: relative;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: mon;
+    color: #111827;
+}
+header > nav > section > a:hover{
+    color: #f97316;
+    transition: 0.5s ease;
+}
+header > nav > section > a::after{
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -2px;
+    background-color:#f97316;
+    transition: width 0.5s ease;
+}
+header > nav > section > a:hover::after{
+    width: 100%;
+}
+button,input,textarea{
+    background-color: #fff7ed;
+}
+header > nav > button{
+    color: #111827;
+    padding: 10px;
+    border-radius: 6px;
+    border: 3px solid #111827;
+    font-size: 16px;
+    font-family: mon3;
+    transition: 0.3s ease;
+}
+header > nav > button:hover{
+    cursor: pointer;
+    color: #f97316;
+    border-color: #f97316;
+}
+
+header > section{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    padding-top: 10vh;
+    justify-content: space-around;
+    align-items: center;
+}
+header > section > div{
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+header > section > div > h1{
+    font-size: 36px;
+    font-family: mon2;
+    width: fit-content;
+    margin-bottom: 10px;
+}
+header > section > div > p{
+    font-size: 20px;
+    font-family: mon;
+    width: 550px;
+    padding-bottom: 10px;
+    line-height: 30px;
+}
+header > section > div > button{
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 6px;
+    border: 3px solid #111827;
+    font-size: 18px;
+    font-family: mon;
+    transition: 0.3s ease;
+}
+header > section > div > button:hover{
+    cursor: pointer;
+    color: #f97316;
+    border-color: #f97316;
+}
+header > section > img{
+    width: 40%;
+    animation: floatBurger 2s ease-in-out infinite;
+}
+@keyframes floatBurger{
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+/*
+============
+|Header End|
+============
+*/
+
+/*
+===============
+|Offers Begain|
+===============
+*/
+main > h2{
+    padding-top: 60px;
+    margin-bottom: 60px;
+    text-align: center;
+    font-size: 32px;
+    font-family: mon4;
+    color: #f97316;
+}
+main > h2 > span{
+    color:#111827; 
+}
+.offer{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    column-gap: 40px;
+    row-gap: 40px;
+}
+.offer > div{
+    width: 640px;
+    height: 250px;
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 12px  rgba(104, 114, 128, 0.5);
+    transition: 0.5s ease;
+}
+.offer > div:hover{
+    transform: scale(1.05);
+}
+.cont > h2{
+    width: fit-content;
+    margin-bottom: 10px;
+    font-family: mon3;
+}
+.cont{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.cont > p{
+    font-family: mon;
+    line-height: 30px;
+    width: 400px;
+}
+.cont > p:nth-child(3){
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-family: mon;
+    font-size: 18px;
+    line-height: 30px;
+    width: 400px;
+    color: #f97316;
+}
+.offer > div > img{
+    width: 180px;
+    height: 170px;
+    align-self: center;
+}
+.cont > button{
+    width: 150px;
+    font-family: mon3;
+    color: #687280;
+    padding: 10px;
+    margin-top: 10px;
+    border: 3px solid #687280;
+    font-size: 16px;
+}
+.cont > button:hover{
+    transition: 0.3s ease;
+    color: #111827;
+    border-color: #111827;
+    cursor: pointer;
+}
+/*
+============
+|Offers End|
+============
+*/
+
+/*
+=============
+|Menu Begain|
+=============
+*/
+.menu_h2{
+    margin-top: 20px;
+}
+.menu{
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    column-gap: 40px;
+    row-gap: 40px;
+}
+.menu > div{
+    width: 300px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 12px  rgba(104, 114, 128, 0.3);
+    transition: 0.5s ease;
+    border-radius: 50px
+}
+.menu > div:hover{
+    transform: scale(1.05);
+}
+.menu > div > img{
+    width: 150px;
+    height: 150px;
+}
+.menu_cont > h2{
+    font-size: 18px;
+    font-family: mon3;
+    width: fit-content;
+}
+.menu_cont > p{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-family: mon;
+    font-size: 18px;
+    line-height: 30px;
+    color: #f97316;
+}
+.menu_cont > button{
+    width: 100px;
+    font-family: mon3;
+    color: #687280;
+    padding: 8px;
+    border: 3px solid #687280;
+    font-size: 14px;
+    border-radius: 50px
+}
+.menu_cont > button:hover{
+    transition: 0.3s ease;
+    color: #111827;
+    border-color: #111827;
+    cursor: pointer;
+}
+/*
+==========
+|Menu End|
+==========
+*/
+
+/*
+================
+|Gallery Begain|
+================
+*/
+#gallary{
+    margin-top: 20px;
+}
+.column > img{
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.4s ease;
+    filter: grayscale(0.3);
+}
+.column > img:hover{
+    transform: scale(1.02);
+    filter: grayscale(0);
+}
+.gallary{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 10px;
+}
+.column{
+    display: flex;
+    flex-direction: column;
+}
+@media only screen and (max-width:770px){
+    .gallary{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+}
+/*
+=============
+|Gallery End|
+=============
+*/
+
+/*
+================
+|Contact Begain|
+================
+*/
+#contact{
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+.contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+.contact > form{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: 0 4px 12px  rgba(104, 114, 128, 0.3);
+    border-radius: 20px;
+}
+.contact > form > input , textarea{
+    padding: 15px;
+    width: 400px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    border: 2px #f97316 solid;
+    font-family: mon3;
+    color: #687280;
+}
+.contact > form > button{
+    padding: 15px;
+    width: 200px;
+    border-radius: 12px;
+    border: 2px #f97316 solid;
+    align-self: center;
+    font-family: mon3;
+    color: #687280;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+.contact > form > button:hover{
+    background-color: #f97316;
+    color:#111827;
+    border-color: #111827;
+}
+/*
+=============
+|Contact End|
+=============
+*/
+/*
+===============
+|Footer Begain|
+===============
+*/
+footer{
+    background-color: #111827;
+    padding: 50px 0 30px;
+    color: #e5e7eb;
+}
+.All{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-evenly;
+}
+.social > h2{
+    font-family: mon2;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.social > ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.social > ul > li > i{
+    padding: 0;
+    margin: 0;
+    width: fit-content;
+    font-size: 28px;
+    transition: 0.5s ease;
+}
+.social > ul > li > i:hover{
+    transform: scale(1.2);
+    color: #f97316;
+    cursor: pointer;
+}
+.locations > h2{
+    text-align: center;
+    font-family: mon2;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.cityphones{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    font-family: mon3;
+}
+.city > div:nth-child(1), .city > div:nth-child(2){
+    margin-bottom: 20px;
+}
+.phones > div:nth-child(1), .phones > div:nth-child(2){
+    margin-bottom: 20px;
+}
+i{
+    margin-right: 10px;
+}
+.city > div:hover{
+    color: #f97316;
+    cursor: pointer;
+}
+.phones > div:hover{
+    color: #f97316;
+    cursor: pointer;
+}
+.access > h2{
+    font-family: mon2;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.access > div{
+    font-family: mon3;
+}
+.access > div > a{
+    width: fit-content;
+    color: #f97316;
+    cursor: pointer;
+}
+.access > div > a:hover{
+    color: #f97316;
+    cursor: pointer;
+}
+.access > div > a{
+    display: block;
+    text-decoration: none;
+    color: #e5e7eb;
+}
+.access > div > a:nth-child(1), .access > div > a:nth-child(2), .access > div > a:nth-child(3){
+    margin-bottom: 20px;
+}
+/*
+============
+|Footer End|
+============
+*/
